@@ -1,45 +1,53 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142B50,100:316AC5&height=200&section=header&text=Shreyaa%20Ganesh&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Research%20%7C%20Development&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:191321,50:382449,100:191321&text=shreyaa%20ganesh.&fontSize=52&fontColor=E8C8FF&fontAlignY=48&desc=CODE%20%2F%20CREATE%20%2F%20EXPLORE&descSize=14&descAlignY=70&descColor=C6F478" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=7DA9E8&center=true&vCenter=true&width=600&lines=Building+things.+Breaking+things.+Learning.;Exploring+software+and+systems.;Turning+ideas+into+working+solutions." />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=17&duration=3500&pause=1200&color=C6F478&center=true&vCenter=true&width=600&lines=A+little+curiosity.+A+lot+of+code.;Currently+building+something.;Perpetually+a+work+in+progress." />
 
-[![Email](https://img.shields.io/badge/Email-142B50?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shreyaa.ganesh48@nmims.in)
-[![GitHub](https://img.shields.io/badge/GitHub-142B50?style=for-the-badge&logo=github&logoColor=white)](https://github.com/soyasticks)
+<br>
+
+`computer engineering` · `research & development` · `mumbai, india`
+
+<br>
+
+[![Email](https://img.shields.io/badge/SAY_HELLO-E8C8FF?style=for-the-badge&logo=gmail&logoColor=191321)](mailto:shreyaa.ganesh48@nmims.in)
 
 </div>
 
-## About Me
+---
 
-I'm a Computer Engineering undergraduate at SVKM's NMIMS MPSTME, 
-Mumbai, interested in building software, exploring emerging 
-technologies and understanding how systems work.
+## 01 — a little about me
 
-- Computer Engineering undergraduate, Class of 2028
-- Head of Research & Development, ACM Student Chapter, NMIMS
-- Interested in software engineering, computer networks, cloud 
-  computing, artificial intelligence and cybersecurity
-- Exploring open-source development and research-driven engineering
+I'm Shreyaa, a Computer Engineering undergraduate at 
+SVKM's NMIMS MPSTME, Mumbai.
+
+I enjoy exploring how technology works beneath the surface,
+experimenting with new ideas and turning them into working software.
+
+- Computer Engineering · Class of 2028
+- Head of Research & Development · ACM Student Chapter, NMIMS
+- Interested in software, systems, networks, AI and cloud computing
+- Exploring open-source development and technical research
 
 ---
 
-## Featured Projects
+## 02 — things i've built
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### NetScope
+### [NetScope ↗](https://github.com/soyasticks/NetScope)
 
 **Network Observability & Failure Simulation**
 
-A real-time Linux networking platform featuring concurrent TCP/UDP 
-probes, passive packet capture, failure detection and an interactive 
-network simulation dashboard.
+A Linux networking platform featuring concurrent TCP/UDP 
+probes, packet capture, failure detection and real-time 
+network visualisation.
 
-`C++20` `Linux` `libpcap` `FastAPI` `React`
-
-[Explore Repository](https://github.com/soyasticks/NetScope)
+![C++](https://img.shields.io/badge/C++20-C6F478?style=flat-square&logo=cplusplus&logoColor=191321)
+![Linux](https://img.shields.io/badge/Linux-C6F478?style=flat-square&logo=linux&logoColor=191321)
+![React](https://img.shields.io/badge/React-C6F478?style=flat-square&logo=react&logoColor=191321)
 
 </td>
 <td width="50%" valign="top">
@@ -48,11 +56,12 @@ network simulation dashboard.
 
 **Cloud-Based Document Intelligence**
 
-A retrieval-augmented generation system for document-based 
-question answering using serverless cloud infrastructure 
-and semantic retrieval.
+A serverless retrieval-augmented generation system 
+for document-based question answering and semantic retrieval.
 
-`AWS` `Python` `FAISS` `React`
+![AWS](https://img.shields.io/badge/AWS-E8C8FF?style=flat-square&logo=amazonwebservices&logoColor=191321)
+![Python](https://img.shields.io/badge/Python-E8C8FF?style=flat-square&logo=python&logoColor=191321)
+![FAISS](https://img.shields.io/badge/FAISS-E8C8FF?style=flat-square)
 
 </td>
 </tr>
@@ -61,12 +70,13 @@ and semantic retrieval.
 
 ### Silent Sign
 
-**Real-Time Sign Language Recognition**
+**On-Device Sign Language Recognition**
 
-An on-device American Sign Language recognition application 
-designed to make communication more accessible.
+Real-time American Sign Language recognition 
+with on-device inference for accessible communication.
 
-`TensorFlow` `JavaScript` `Computer Vision`
+![TensorFlow](https://img.shields.io/badge/TensorFlow-F1B8CE?style=flat-square&logo=tensorflow&logoColor=191321)
+![JavaScript](https://img.shields.io/badge/JavaScript-F1B8CE?style=flat-square&logo=javascript&logoColor=191321)
 
 </td>
 <td width="50%" valign="top">
@@ -75,10 +85,12 @@ designed to make communication more accessible.
 
 **Agricultural Market Intelligence**
 
-A data-driven platform for agricultural market discovery, 
-price forecasting and market comparison.
+A data-driven platform for agricultural market discovery,
+market comparison and price forecasting.
 
-`Python` `FastAPI` `React` `SQLite`
+![Python](https://img.shields.io/badge/Python-F3D6A2?style=flat-square&logo=python&logoColor=191321)
+![FastAPI](https://img.shields.io/badge/FastAPI-F3D6A2?style=flat-square&logo=fastapi&logoColor=191321)
+![SQLite](https://img.shields.io/badge/SQLite-F3D6A2?style=flat-square&logo=sqlite&logoColor=191321)
 
 </td>
 </tr>
@@ -86,68 +98,70 @@ price forecasting and market comparison.
 
 ---
 
-## Technical Toolkit
+## 03 — my toolkit
 
-<div align="center">
+**Languages**
 
-**Programming Languages**
+![C](https://img.shields.io/badge/C-282032?style=for-the-badge&logo=c&logoColor=E8C8FF)
+![C++](https://img.shields.io/badge/C++-282032?style=for-the-badge&logo=cplusplus&logoColor=E8C8FF)
+![Python](https://img.shields.io/badge/Python-282032?style=for-the-badge&logo=python&logoColor=E8C8FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-282032?style=for-the-badge&logo=javascript&logoColor=E8C8FF)
+![Java](https://img.shields.io/badge/Java-282032?style=for-the-badge&logo=openjdk&logoColor=E8C8FF)
 
-![C++](https://img.shields.io/badge/C++-142B50?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-142B50?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-142B50?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-142B50?style=for-the-badge&logo=javascript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-142B50?style=for-the-badge&logo=openjdk&logoColor=white)
+**Development**
 
-**Frameworks & Development**
+![React](https://img.shields.io/badge/React-282032?style=for-the-badge&logo=react&logoColor=C6F478)
+![Node.js](https://img.shields.io/badge/Node.js-282032?style=for-the-badge&logo=nodedotjs&logoColor=C6F478)
+![FastAPI](https://img.shields.io/badge/FastAPI-282032?style=for-the-badge&logo=fastapi&logoColor=C6F478)
+![Express](https://img.shields.io/badge/Express-282032?style=for-the-badge&logo=express&logoColor=C6F478)
 
-![React](https://img.shields.io/badge/React-142B50?style=for-the-badge&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-142B50?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-142B50?style=for-the-badge&logo=fastapi&logoColor=white)
-![Express](https://img.shields.io/badge/Express-142B50?style=for-the-badge&logo=express&logoColor=white)
+**Systems & Cloud**
 
-**Systems & Infrastructure**
-
-![Linux](https://img.shields.io/badge/Linux-142B50?style=for-the-badge&logo=linux&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-142B50?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-142B50?style=for-the-badge&logo=cmake&logoColor=white)
-![Git](https://img.shields.io/badge/Git-142B50?style=for-the-badge&logo=git&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-142B50?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-282032?style=for-the-badge&logo=linux&logoColor=F1B8CE)
+![AWS](https://img.shields.io/badge/AWS-282032?style=for-the-badge&logo=amazonwebservices&logoColor=F1B8CE)
+![Git](https://img.shields.io/badge/Git-282032?style=for-the-badge&logo=git&logoColor=F1B8CE)
+![CMake](https://img.shields.io/badge/CMake-282032?style=for-the-badge&logo=cmake&logoColor=F1B8CE)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-282032?style=for-the-badge)
 
 **Databases**
 
-![MySQL](https://img.shields.io/badge/MySQL-142B50?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-142B50?style=for-the-badge&logo=sqlite&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle_SQL-142B50?style=for-the-badge&logo=oracle&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-142B50?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-282032?style=for-the-badge&logo=sqlite&logoColor=F3D6A2)
+![MySQL](https://img.shields.io/badge/MySQL-282032?style=for-the-badge&logo=mysql&logoColor=F3D6A2)
+![Oracle](https://img.shields.io/badge/Oracle_SQL-282032?style=for-the-badge&logo=oracle&logoColor=F3D6A2)
+![MongoDB](https://img.shields.io/badge/MongoDB-282032?style=for-the-badge&logo=mongodb&logoColor=F3D6A2)
 
-**Artificial Intelligence & Data**
+**AI & Data**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-142B50?style=for-the-badge&logo=tensorflow&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-142B50?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-142B50?style=for-the-badge&logo=pandas&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-142B50?style=for-the-badge)
-
-</div>
+![TensorFlow](https://img.shields.io/badge/TensorFlow-282032?style=for-the-badge&logo=tensorflow&logoColor=E8C8FF)
+![NumPy](https://img.shields.io/badge/NumPy-282032?style=for-the-badge&logo=numpy&logoColor=E8C8FF)
+![Pandas](https://img.shields.io/badge/Pandas-282032?style=for-the-badge&logo=pandas&logoColor=E8C8FF)
+![FAISS](https://img.shields.io/badge/FAISS-282032?style=for-the-badge)
 
 ---
 
-## Areas of Interest
+## 04 — currently exploring
 
-```text
-Software Engineering     Systems & Networking
-Artificial Intelligence  Cloud Computing
-Cybersecurity            Research & Development
+```yaml
+interests:
+  - Software Engineering
+  - Systems Programming
+  - Computer Networks
+  - Artificial Intelligence
+  - Cloud Infrastructure
+  - Cybersecurity
+
+mindset: learn, experiment, build, repeat
 ```
 
 ---
 
-## GitHub Activity
+## 05 — the activity log
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=soyasticks&bg_color=0d1117&color=91B8F0&line=5689D6&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=soyasticks&bg_color=0d1117&color=E8C8FF&line=C6F478&point=F1B8CE&area=true&area_color=382449&hide_border=true&custom_title=The%20Building%20Process" width="100%"/>
 
-<img src="https://streak-stats.demolab.com?user=soyasticks&theme=transparent&hide_border=true&ring=5689D6&fire=91B8F0&currStreakLabel=91B8F0" width="75%"/>
+<img src="https://streak-stats.demolab.com?user=soyasticks&background=0D1117&border=0D1117&stroke=382449&ring=C6F478&fire=C6F478&currStreakNum=E8C8FF&sideNums=E8C8FF&currStreakLabel=C6F478&sideLabels=F1B8CE&dates=9F91AB&hide_border=true" width="75%"/>
 
 </div>
 
@@ -155,10 +169,14 @@ Cybersecurity            Research & Development
 
 <div align="center">
 
-<i>Always learning. Always building.</i>
+<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-C6F478?style=flat-square&labelColor=282032"/>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:316AC5,50:142B50,100:0D1117&height=100&section=footer" width="100%"/>
+<i>perpetually a work in progress.</i>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:191321,50:382449,100:191321&height=100&section=footer" width="100%"/>
 
 </div>
