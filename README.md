@@ -1,56 +1,65 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:211217,50:632D3D,100:211217&height=190&section=header&text=Shreyaa%20Ganesh&fontSize=48&fontColor=F1DFBF&fontAlignY=40&desc=Computer%20Engineering%20%7C%20Research%20%26%20Development&descSize=16&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:191321,50:382449,100:191321&text=Shreyaa%20Ganesh&fontSize=52&fontColor=E8C8FF&fontAlignY=48&desc=Software%20Development%20%2F%20Systems%20%2F%20AI&descSize=15&descAlignY=70&descColor=C6F478" width="100%"/>
 
-**NMIMS MPSTME · Mumbai, India · Class of 2028**
+`Computer Engineering` · `NMIMS` · `Mumbai, India`
 
-[![Email](https://img.shields.io/badge/Email-632D3D?style=for-the-badge&logo=gmail&logoColor=F1DFBF)](mailto:shreyaa.ganesh48@nmims.in)
+<br>
+
+[![Email](https://img.shields.io/badge/Email-E8C8FF?style=for-the-badge&logo=gmail&logoColor=191321)](mailto:shreyaa.ganesh48@nmims.in)
 
 </div>
 
-## About
+---
 
-Computer Engineering undergraduate at SVKM's NMIMS 
-Mukesh Patel School of Technology Management & Engineering, Mumbai.
+## 01 / About
 
-My technical interests include software engineering, systems 
-programming, computer networks, cloud computing and artificial 
-intelligence. I am interested in developing practical software 
-solutions and exploring research-oriented engineering.
+Hi, I'm Shreyaa, a Computer Engineering student at NMIMS, Mumbai.
 
-- B.Tech Computer Engineering, 2024–2028
-- Head of Research & Development, ACM Student Chapter, NMIMS
-- Interested in open-source software and technical research
+I'm interested in software development, systems programming, 
+computer networks, cloud infrastructure and artificial intelligence.
+
+Currently exploring Linux-based systems, concurrent programming, 
+distributed applications and open-source development.
 
 ---
 
-## Selected Projects
+## 02 / Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [NetScope](https://github.com/soyasticks/NetScope)
+### <a href="https://github.com/soyasticks/NetScope">NetScope ↗</a>
 
-**Network Observability & Failure Simulation**
+<b>Network Observability & Failure Simulation</b>
 
-Real-time Linux networking platform with concurrent TCP/UDP 
-probes, passive packet capture, failure detection and controlled 
-network simulation.
+<p>A native C++ networking engine for real-time monitoring, 
+TCP/UDP probing, passive packet capture and controlled 
+network failure simulation.</p>
 
-`C++20` `Linux` `libpcap` `FastAPI` `React`
+<img src="https://img.shields.io/badge/C++20-C6F478?style=flat-square&logo=cplusplus&logoColor=191321"/>
+<img src="https://img.shields.io/badge/Linux-C6F478?style=flat-square&logo=linux&logoColor=191321"/>
+<img src="https://img.shields.io/badge/libpcap-C6F478?style=flat-square"/>
+<img src="https://img.shields.io/badge/FastAPI-C6F478?style=flat-square&logo=fastapi&logoColor=191321"/>
+<img src="https://img.shields.io/badge/React-C6F478?style=flat-square&logo=react&logoColor=191321"/>
 
 </td>
 <td width="50%" valign="top">
 
-### CloudRAG
+### <a href="https://cloud-rag-k365.vercel.app/">CloudRAG ↗</a>
 
-**Serverless Document Intelligence**
+<b>Serverless Document Intelligence</b>
 
-Cloud-based retrieval-augmented generation system for 
-document retrieval and context-aware question answering.
+<p>A cloud-native RAG application for semantic document 
+retrieval and source-grounded question answering 
+using AWS serverless infrastructure.</p>
 
-`AWS` `Python` `FAISS` `React`
+<img src="https://img.shields.io/badge/AWS-E8C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-E8C8FF?style=flat-square&logo=python&logoColor=191321"/>
+<img src="https://img.shields.io/badge/Bedrock-E8C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/FAISS-E8C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/React-E8C8FF?style=flat-square&logo=react&logoColor=191321"/>
 
 </td>
 </tr>
@@ -59,24 +68,31 @@ document retrieval and context-aware question answering.
 
 ### Silent Sign
 
-**Sign Language Recognition**
+<b>On-Device Sign Language Recognition</b>
 
-Real-time American Sign Language recognition using 
-on-device machine learning for accessible communication.
+<p>A browser extension for real-time American Sign Language 
+finger-spelling recognition, with inference performed 
+entirely on-device.</p>
 
-`TensorFlow` `JavaScript` `Computer Vision`
+<img src="https://img.shields.io/badge/TensorFlow-F1B8CE?style=flat-square&logo=tensorflow&logoColor=191321"/>
+<img src="https://img.shields.io/badge/JavaScript-F1B8CE?style=flat-square&logo=javascript&logoColor=191321"/>
+<img src="https://img.shields.io/badge/Computer_Vision-F1B8CE?style=flat-square"/>
 
 </td>
 <td width="50%" valign="top">
 
 ### AgriSetu
 
-**Agricultural Market Intelligence**
+<b>Agricultural Market Intelligence</b>
 
-Data-driven agricultural platform for market discovery, 
-price forecasting and comparative market analysis.
+<p>A market discovery and price forecasting platform 
+using 170,000+ agricultural market records, featuring 
+comparative analytics and multilingual support.</p>
 
-`Python` `FastAPI` `SQLite` `React`
+<img src="https://img.shields.io/badge/Python-F3D6A2?style=flat-square&logo=python&logoColor=191321"/>
+<img src="https://img.shields.io/badge/FastAPI-F3D6A2?style=flat-square&logo=fastapi&logoColor=191321"/>
+<img src="https://img.shields.io/badge/SQLite-F3D6A2?style=flat-square&logo=sqlite&logoColor=191321"/>
+<img src="https://img.shields.io/badge/React-F3D6A2?style=flat-square&logo=react&logoColor=191321"/>
 
 </td>
 </tr>
@@ -84,72 +100,100 @@ price forecasting and comparative market analysis.
 
 ---
 
-## Technical Skills
-
-**Programming Languages**
-
-![C](https://img.shields.io/badge/C-351820?style=flat-square&logo=c&logoColor=F1DFBF)
-![C++](https://img.shields.io/badge/C++-351820?style=flat-square&logo=cplusplus&logoColor=F1DFBF)
-![Python](https://img.shields.io/badge/Python-351820?style=flat-square&logo=python&logoColor=F1DFBF)
-![JavaScript](https://img.shields.io/badge/JavaScript-351820?style=flat-square&logo=javascript&logoColor=F1DFBF)
-![Java](https://img.shields.io/badge/Java-351820?style=flat-square&logo=openjdk&logoColor=F1DFBF)
-
-**Frameworks & Development**
-
-![React](https://img.shields.io/badge/React-351820?style=flat-square&logo=react&logoColor=F1DFBF)
-![Node.js](https://img.shields.io/badge/Node.js-351820?style=flat-square&logo=nodedotjs&logoColor=F1DFBF)
-![FastAPI](https://img.shields.io/badge/FastAPI-351820?style=flat-square&logo=fastapi&logoColor=F1DFBF)
-![Express](https://img.shields.io/badge/Express-351820?style=flat-square&logo=express&logoColor=F1DFBF)
-
-**Systems & Cloud**
-
-![Linux](https://img.shields.io/badge/Linux-351820?style=flat-square&logo=linux&logoColor=F1DFBF)
-![AWS](https://img.shields.io/badge/AWS-351820?style=flat-square&logo=amazonwebservices&logoColor=F1DFBF)
-![CMake](https://img.shields.io/badge/CMake-351820?style=flat-square&logo=cmake&logoColor=F1DFBF)
-![Git](https://img.shields.io/badge/Git-351820?style=flat-square&logo=git&logoColor=F1DFBF)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-351820?style=flat-square)
-![POSIX](https://img.shields.io/badge/POSIX_Sockets-351820?style=flat-square)
-![libpcap](https://img.shields.io/badge/libpcap-351820?style=flat-square)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-351820?style=flat-square&logo=mysql&logoColor=F1DFBF)
-![SQLite](https://img.shields.io/badge/SQLite-351820?style=flat-square&logo=sqlite&logoColor=F1DFBF)
-![Oracle](https://img.shields.io/badge/Oracle_SQL-351820?style=flat-square&logo=oracle&logoColor=F1DFBF)
-![MongoDB](https://img.shields.io/badge/MongoDB-351820?style=flat-square&logo=mongodb&logoColor=F1DFBF)
-
-**Machine Learning & Data**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-351820?style=flat-square&logo=tensorflow&logoColor=F1DFBF)
-![NumPy](https://img.shields.io/badge/NumPy-351820?style=flat-square&logo=numpy&logoColor=F1DFBF)
-![Pandas](https://img.shields.io/badge/Pandas-351820?style=flat-square&logo=pandas&logoColor=F1DFBF)
-![FAISS](https://img.shields.io/badge/FAISS-351820?style=flat-square)
-
----
-
-## Research Interests
-
-- Computer Networks and Distributed Systems
-- Artificial Intelligence and Machine Learning
-- Cloud Computing and Software Architecture
-- Cybersecurity and Federated Learning
-
----
-
-## GitHub Activity
+## 03 / Tech Stack
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=soyasticks&bg_color=0d1117&color=F1DFBF&line=B76E79&point=F1DFBF&area=true&area_color=632D3D&hide_border=true" width="100%"/>
+#### Languages
 
-<img src="https://streak-stats.demolab.com?user=soyasticks&background=0D1117&hide_border=true&ring=B76E79&fire=E5C99B&currStreakNum=F1DFBF&sideNums=F1DFBF&currStreakLabel=B76E79&sideLabels=E5C99B&dates=AAAAAA" width="75%"/>
+![C](https://img.shields.io/badge/C-282032?style=for-the-badge&logo=c&logoColor=E8C8FF)
+![C++](https://img.shields.io/badge/C++-282032?style=for-the-badge&logo=cplusplus&logoColor=E8C8FF)
+![Python](https://img.shields.io/badge/Python-282032?style=for-the-badge&logo=python&logoColor=E8C8FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-282032?style=for-the-badge&logo=javascript&logoColor=E8C8FF)
+
+#### Frameworks & APIs
+
+![React](https://img.shields.io/badge/React-282032?style=for-the-badge&logo=react&logoColor=C6F478)
+![Node.js](https://img.shields.io/badge/Node.js-282032?style=for-the-badge&logo=nodedotjs&logoColor=C6F478)
+![FastAPI](https://img.shields.io/badge/FastAPI-282032?style=for-the-badge&logo=fastapi&logoColor=C6F478)
+![Vite](https://img.shields.io/badge/Vite-282032?style=for-the-badge&logo=vite&logoColor=C6F478)
+![WebSockets](https://img.shields.io/badge/WebSockets-282032?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-282032?style=for-the-badge)
+
+#### Systems & Developer Tools
+
+![Linux](https://img.shields.io/badge/Linux-282032?style=for-the-badge&logo=linux&logoColor=F1B8CE)
+![CMake](https://img.shields.io/badge/CMake-282032?style=for-the-badge&logo=cmake&logoColor=F1B8CE)
+![Git](https://img.shields.io/badge/Git-282032?style=for-the-badge&logo=git&logoColor=F1B8CE)
+![GitHub](https://img.shields.io/badge/GitHub-282032?style=for-the-badge&logo=github&logoColor=F1B8CE)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-282032?style=for-the-badge)
+![POSIX](https://img.shields.io/badge/POSIX-282032?style=for-the-badge)
+![libpcap](https://img.shields.io/badge/libpcap-282032?style=for-the-badge)
+
+#### Databases
+
+![SQLite](https://img.shields.io/badge/SQLite-282032?style=for-the-badge&logo=sqlite&logoColor=F3D6A2)
+![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-282032?style=for-the-badge&logo=oracle&logoColor=F3D6A2)
+![MongoDB](https://img.shields.io/badge/MongoDB-282032?style=for-the-badge&logo=mongodb&logoColor=F3D6A2)
+
+#### Cloud & Infrastructure
+
+![AWS](https://img.shields.io/badge/AWS-282032?style=for-the-badge&logoColor=C6F478)
+![Lambda](https://img.shields.io/badge/Lambda-282032?style=for-the-badge&logo=awslambda&logoColor=C6F478)
+![S3](https://img.shields.io/badge/Amazon_S3-282032?style=for-the-badge&logo=amazons3&logoColor=C6F478)
+![Bedrock](https://img.shields.io/badge/Bedrock-282032?style=for-the-badge)
+![API Gateway](https://img.shields.io/badge/API_Gateway-282032?style=for-the-badge)
+
+#### AI & Machine Learning
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-282032?style=for-the-badge&logo=tensorflow&logoColor=E8C8FF)
+![FAISS](https://img.shields.io/badge/FAISS-282032?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-282032?style=for-the-badge)
+![Federated Learning](https://img.shields.io/badge/Federated_Learning-282032?style=for-the-badge)
 
 </div>
 
 ---
 
+## 04 / Open Source
+
+<a href="https://github.com/BerriAI/litellm">
+<img src="https://img.shields.io/badge/LiteLLM-Open_Source-E8C8FF?style=for-the-badge&logo=github&labelColor=282032&logoColor=white"/>
+</a>
+
+Contributed to MCP authentication error handling, OAuth error 
+reporting, secure logging and regression testing.
+
+[Issue #42477](https://github.com/BerriAI/litellm/issues/42477)
+
+---
+
+## 05 / GitHub Statistics
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:211217,50:632D3D,100:211217&height=25&section=footer" width="100%"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=soyasticks&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E8C8FF&text_color=C9B8D8&icon_color=C6F478&rank_icon=github"/>
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soyasticks&layout=compact&hide_border=true&bg_color=0D1117&title_color=E8C8FF&text_color=C9B8D8"/>
+
+<br><br>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=soyasticks&background=0D1117&border=0D1117&stroke=382449&ring=C6F478&fire=C6F478&currStreakNum=E8C8FF&sideNums=E8C8FF&currStreakLabel=C6F478&sideLabels=F1B8CE&dates=9F91AB&hide_border=true"/>
+
+</div>
+
+---
+
+## 06 / Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=soyasticks&bg_color=0d1117&color=E8C8FF&line=C6F478&point=F1B8CE&area=true&area_color=382449&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:191321,50:382449,100:191321&height=100&section=footer" width="100%"/>
 
 </div>
